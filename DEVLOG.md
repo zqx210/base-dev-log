@@ -30,3 +30,7 @@
 ## 2026-06-20 12:56
 
 整理了 Base 生态的 DeFi 协议清单:Aerodrome / Moonwell / Seamless / Morpho。
+
+## 2026-06-20 21:30
+
+用 cast 测试了合约的 view 函数,直接读链上状态比节点快。
