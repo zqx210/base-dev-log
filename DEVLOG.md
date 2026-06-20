@@ -50,3 +50,7 @@
 ## 2026-06-20 11:15
 
 写了个脚本监听合约事件,用 ethers.js 的 WebSocket provider。
+
+## 2026-06-20 21:21
+
+研究 Aerodrome 的 CL 池机制,发现 slipstream 模式对小额流动性更友好。
