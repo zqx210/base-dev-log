@@ -26,3 +26,7 @@
 ## 2026-06-20 18:52
 
 前端集成了 Coinbase Wallet SDK,二维码扫码登录体验很流畅。
+
+## 2026-06-20 12:56
+
+整理了 Base 生态的 DeFi 协议清单:Aerodrome / Moonwell / Seamless / Morpho。
