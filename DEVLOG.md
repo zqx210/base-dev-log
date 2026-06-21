@@ -58,3 +58,7 @@
 ## 2026-06-21 09:09
 
 调通了 Base 主网的 RPC,延迟稳定在 80ms 左右,Coinbase 节点质量不错。
+
+## 2026-06-21 18:41
+
+写了个脚本监听合约事件,用 ethers.js 的 WebSocket provider。
