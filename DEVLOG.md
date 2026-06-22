@@ -94,3 +94,7 @@
 ## 2026-06-22 12:08
 
 给前端加了 onchain 身份验证,用 EIP-4361 Sign-In With Ethereum。
+
+## 2026-06-22 12:14
+
+研究了 EIP-7702 在 Base 上的支持,EOA 可以临时变成 smart account。
