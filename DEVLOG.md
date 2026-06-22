@@ -106,3 +106,7 @@
 ## 2026-06-22 09:10
 
 研究了 Base 的 batch transaction,可以把多笔操作打包成一笔,省 gas。
+
+## 2026-06-22 16:27
+
+给前端加了 onchain 身份验证,用 EIP-4361 Sign-In With Ethereum。
