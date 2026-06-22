@@ -110,3 +110,7 @@
 ## 2026-06-22 16:27
 
 给前端加了 onchain 身份验证,用 EIP-4361 Sign-In With Ethereum。
+
+## 2026-06-22 22:58
+
+测了跨链桥 Superbridge,从 L1 转 ETH 到 Base 大概 15 分钟到账。
