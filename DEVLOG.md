@@ -90,3 +90,7 @@
 ## 2026-06-22 13:41
 
 在 Base Sepolia 上部署了测试合约,gas 费比主网低很多,交互很顺。
+
+## 2026-06-22 12:08
+
+给前端加了 onchain 身份验证,用 EIP-4361 Sign-In With Ethereum。
