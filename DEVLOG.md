@@ -114,3 +114,7 @@
 ## 2026-06-22 22:58
 
 测了跨链桥 Superbridge,从 L1 转 ETH 到 Base 大概 15 分钟到账。
+
+## 2026-06-23 20:19
+
+研究了 EIP-7702 在 Base 上的支持,EOA 可以临时变成 smart account。
