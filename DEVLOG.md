@@ -130,3 +130,7 @@
 ## 2026-06-23 18:25
 
 整理了 Base 生态的 DeFi 协议清单:Aerodrome / Moonwell / Seamless / Morpho。
+
+## 2026-06-23 22:28
+
+给前端加了 onchain 身份验证,用 EIP-4361 Sign-In With Ethereum。
