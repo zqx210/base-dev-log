@@ -122,3 +122,7 @@
 ## 2026-06-23 22:04
 
 前端集成了 Coinbase Wallet SDK,二维码扫码登录体验很流畅。
+
+## 2026-06-23 22:51
+
+给前端加了 onchain 身份验证,用 EIP-4361 Sign-In With Ethereum。
