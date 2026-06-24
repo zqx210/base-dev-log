@@ -166,3 +166,7 @@
 ## 2026-06-24 17:50
 
 整理了 Base 生态的 DeFi 协议清单:Aerodrome / Moonwell / Seamless / Morpho。
+
+## 2026-06-24 15:37
+
+把项目的依赖从 ethers v5 升到 v6,API 变化不少,改了一下午。
