@@ -178,3 +178,7 @@
 ## 2026-06-25 12:17
 
 用 cast 测试了合约的 view 函数,直接读链上状态比节点快。
+
+## 2026-06-25 13:01
+
+整理了 Base 生态的 DeFi 协议清单:Aerodrome / Moonwell / Seamless / Morpho。
