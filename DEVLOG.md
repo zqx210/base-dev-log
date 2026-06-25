@@ -186,3 +186,7 @@
 ## 2026-06-25 14:50
 
 整理了 Base 生态的 DeFi 协议清单:Aerodrome / Moonwell / Seamless / Morpho。
+
+## 2026-06-25 10:20
+
+在 Aerodrome 上做了流动性,slipstream CL 池的 APR 比较稳定。
