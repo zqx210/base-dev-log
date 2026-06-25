@@ -194,3 +194,7 @@
 ## 2026-06-25 20:03
 
 给 DApp 加了 Base 网络自动切换,用 wallet_switchEthereumChain。
+
+## 2026-06-25 10:25
+
+测了跨链桥 Superbridge,从 L1 转 ETH 到 Base 大概 15 分钟到账。
