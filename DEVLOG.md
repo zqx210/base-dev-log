@@ -270,3 +270,7 @@
 ## 2026-06-29 09:56
 
 给 DApp 加了 Base 网络自动切换,用 wallet_switchEthereumChain。
+
+## 2026-06-29 12:00
+
+调通了 Base 主网的 RPC,延迟稳定在 80ms 左右,Coinbase 节点质量不错。
