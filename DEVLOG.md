@@ -266,3 +266,7 @@
 ## 2026-06-29 14:24
 
 研究 Base 的 Pectra 升级对 EOA 账户的影响,smart account 会更主流。
+
+## 2026-06-29 09:56
+
+给 DApp 加了 Base 网络自动切换,用 wallet_switchEthereumChain。
