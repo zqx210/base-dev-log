@@ -302,3 +302,7 @@
 ## 2026-06-30 12:15
 
 研究 Coinbase Smart Wallet 的 session key,可以做无 gas 交互。
+
+## 2026-06-30 20:55
+
+调通了 Base 主网的 RPC,延迟稳定在 80ms 左右,Coinbase 节点质量不错。
