@@ -326,3 +326,7 @@
 ## 2026-07-01 10:33
 
 在 Base 上跑了一笔 USDC 转账,确认时间 2 秒,体验接近即时。
+
+## 2026-07-01 11:22
+
+给 DApp 加了 Base 网络自动切换,用 wallet_switchEthereumChain。
