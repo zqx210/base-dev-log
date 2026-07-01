@@ -330,3 +330,7 @@
 ## 2026-07-01 11:22
 
 给 DApp 加了 Base 网络自动切换,用 wallet_switchEthereumChain。
+
+## 2026-07-01 14:10
+
+把项目的依赖从 ethers v5 升到 v6,API 变化不少,改了一下午。
