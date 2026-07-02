@@ -366,3 +366,7 @@
 ## 2026-07-02 18:41
 
 给前端加了 onchain 身份验证,用 EIP-4361 Sign-In With Ethereum。
+
+## 2026-07-02 14:25
+
+研究 Aerodrome 的 CL 池机制,发现 slipstream 模式对小额流动性更友好。
