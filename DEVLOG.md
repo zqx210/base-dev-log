@@ -362,3 +362,7 @@
 ## 2026-07-02 15:39
 
 给 DApp 加了 Base 网络自动切换,用 wallet_switchEthereumChain。
+
+## 2026-07-02 18:41
+
+给前端加了 onchain 身份验证,用 EIP-4361 Sign-In With Ethereum。
