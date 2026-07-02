@@ -346,3 +346,7 @@
 ## 2026-07-02 09:55
 
 整理了 Base 生态的 DeFi 协议清单:Aerodrome / Moonwell / Seamless / Morpho。
+
+## 2026-07-02 18:05
+
+测了一下 Basename 注册,5 字母的名字一年大概 0.002 ETH,挺便宜。
