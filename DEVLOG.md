@@ -358,3 +358,7 @@
 ## 2026-07-02 10:45
 
 研究了 Base 的 batch transaction,可以把多笔操作打包成一笔,省 gas。
+
+## 2026-07-02 15:39
+
+给 DApp 加了 Base 网络自动切换,用 wallet_switchEthereumChain。
